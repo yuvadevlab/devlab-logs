@@ -1,7 +1,6 @@
 /**
  * @file apps/web/src/features/logs/components/LogSearchHistoryPopover.tsx
  * @description Quick history popover dropdown for recent query recalls.
- * @author yuva.devlab@gmail.com
  */
 
 "use client";
