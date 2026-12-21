@@ -2,7 +2,6 @@
  * @file packages/ui/src/styles/reset.css
  * @description Global CSS reset, base tokens, typography, and browser defaults.
  * Governed under W3C Cascade Layer @layer dl-reset.
- * @author yuva.devlab@gmail.com
  */
 
 :root {

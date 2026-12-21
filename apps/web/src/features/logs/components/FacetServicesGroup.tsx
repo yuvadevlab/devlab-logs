@@ -1,7 +1,6 @@
 /**
  * @file apps/web/src/features/logs/components/FacetServicesGroup.tsx
  * @description Microservice facet filter category list and isolation controls.
- * @author yuva.devlab@gmail.com
  */
 
 "use client";

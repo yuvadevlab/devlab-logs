@@ -1,7 +1,6 @@
 /**
  * @file apps/web/src/features/logs/components/FacetLevelsGroup.tsx
  * @description Severity level facet category list and quick filtering.
- * @author yuva.devlab@gmail.com
  */
 
 "use client";

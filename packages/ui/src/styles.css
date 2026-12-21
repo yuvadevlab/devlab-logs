@@ -1,7 +1,6 @@
 /**
  * @file packages/ui/src/styles.css
  * @description Master entry point for DevLab Logs styles using W3C Cascade Layers.
- * @author yuva.devlab@gmail.com
  */
 
 @layer dl-reset, dl-tokens, dl-components, dl-layout, dl-utilities, dl-app;
